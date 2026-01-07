@@ -1,5 +1,4 @@
-Project Overview
-This project focuses on building an end-to-end Credit Risk Analytics system to assess borrower risk and identify high-risk customers using structured banking data. A major emphasis of this project is on robust data cleaning, preprocessing, and feature preparation, ensuring high-quality inputs for reliable analysis and visualization.
+Project Overview: This project focuses on building an end-to-end Credit Risk Analytics system to assess borrower risk and identify high-risk customers using structured banking data. A major emphasis of this project is on robust data cleaning, preprocessing, and feature preparation, ensuring high-quality inputs for reliable analysis and visualization.
 
 Data Understanding
 The dataset contains customer-level banking information such as demographic details, financial indicators, credit behavior, and repayment history. Since raw financial data often contains inconsistencies, missing values, and outliers, significant preprocessing was required before analysis.
